@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" width="1080" height="700" role="img" aria-label="ตัดลิงก์ R1-R2: R1 ออก LSA ใหม่ flood ไปทั้ง area ทุกตัวรัน SPF แล้ว route ย้ายจาก l12 ไป l13 โดย cost เพิ่มจากค่าก่อนหน้าเป็นค่าหลังเปลี่ยน">
+<style>
+text { font-family: "Noto Sans Thai", "DejaVu Sans", sans-serif; font-size: 12px; fill: #1a1a1a; }
+.hdr { font-weight: 700; font-size: 17.5px; }
+.sub { fill: #57606a; font-size: 12.5px; }
+.ptitle { font-weight: 700; font-size: 14px; }
+.txt { font-size: 12px; }
+.lbl { fill: #57606a; font-size: 11px; }
+.small { fill: #57606a; font-size: 10.5px; }
+.big { font-weight: 700; font-size: 20px; fill: #0550ae; }
+.mono { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 11px; fill: #0a3069; }
+.monos { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 10px; fill: #57606a; }
+.bad { fill: #b62324; font-size: 10.5px; font-weight: 700; }
+.boxg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.3; }
+.boxb { fill: #eef4ff; stroke: #0969da; stroke-width: 1.5; }
+.boxy { fill: #fff8e5; stroke: #bf8700; stroke-width: 1.4; }
+.boxi { fill: #eefaf1; stroke: #1a7f37; stroke-width: 1.4; }
+.boxr { fill: #fdeff0; stroke: #b62324; stroke-width: 1.4; }
+.shade { fill: #eefaf1; stroke: #1a7f37; stroke-width: 1.0; stroke-dasharray: 5 4; }
+.cell { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.1; }
+.wire { stroke: #8c959f; stroke-width: 1.8; fill: none; }
+.wire2 { stroke: #b6bfc8; stroke-width: 1.2; fill: none; stroke-dasharray: 5 5; }
+.s1 { stroke: #0969da; stroke-width: 2.2; fill: none; }
+.s2 { stroke: #1a7f37; stroke-width: 2.2; fill: none; }
+.s3 { stroke: #bf8700; stroke-width: 2.2; fill: none; }
+.s4 { stroke: #8250df; stroke-width: 2.2; fill: none; }
+.lifeline { stroke: #b6bfc8; stroke-width: 1.4; stroke-dasharray: 6 6; }
+.head { fill: #8c959f; }
+.head1 { fill: #0969da; }
+.head2 { fill: #1a7f37; }
+.head3 { fill: #bf8700; }
+.head4 { fill: #8250df; }
+.rule { stroke: #d0d7de; stroke-width: 1.2; }
+</style>
+<rect x="0" y="0" width="1080" height="700" fill="#ffffff"/>
+<text class="hdr" x="40" y="40" text-anchor="start">ลิงก์ขาดหนึ่งเส้น — ไม่มีใครสั่งอะไร แต่ทุกคนเปลี่ยนตาม</text>
+<text class="sub" x="40" y="64" text-anchor="start">R1 ออก router-LSA ใหม่ (sequence +1) → flood พร้อม ack → ทุกตัวรัน SPF → ตารางเปลี่ยน</text>
+<text class="ptitle" x="40" y="112" text-anchor="start">ก่อน: l12 ใช้งานได้</text>
+<line class="s2" x1="150.0" y1="215.0" x2="400.0" y2="160.0"/>
+<text class="monos" x="255" y="180" text-anchor="start">cost 10</text>
+<line class="wire" x1="400.0" y1="160.0" x2="650.0" y2="215.0"/>
+<line class="wire" x1="150.0" y1="215.0" x2="650.0" y2="215.0"/>
+<rect class="boxb" x="118.0" y="195.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="150" y="220" text-anchor="middle">R1</text>
+<rect class="boxb" x="368.0" y="140.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="400" y="165" text-anchor="middle">R2</text>
+<rect class="boxb" x="618.0" y="195.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="650" y="220" text-anchor="middle">R3</text>
+<text class="monos" x="515" y="180" text-anchor="start">cost 10</text>
+<text class="monos" x="376" y="237" text-anchor="start">cost 100</text>
+<rect class="cell" x="742.0" y="132.0" width="300.0" height="84.0" rx="8"/>
+<text class="txt" x="756" y="158" text-anchor="start">R1 → R2 → R3</text>
+<text class="monos" x="756" y="178" text-anchor="start">cost 30 · ttl 63</text>
+<text class="monos" x="756" y="197" text-anchor="start">next hop 10.18.12.2</text>
+<line class="rule" x1="40.0" y1="300.0" x2="1040.0" y2="300.0"/>
+<text class="ptitle" x="40" y="336" text-anchor="start">หลัง: l12 ขาด (ip link set l12 down ที่ R1 และ R2)</text>
+<line class="wire2" x1="150.0" y1="435.0" x2="400.0" y2="380.0"/>
+<text class="bad" x="269" y="378" text-anchor="start">l12 down</text>
+<line class="boxr" x1="194.0" y1="409.0" x2="356.0" y2="388.0" stroke-width="3"/>
+<line class="boxr" x1="194.0" y1="388.0" x2="356.0" y2="409.0" stroke-width="3"/>
+<line class="wire" x1="400.0" y1="380.0" x2="650.0" y2="435.0"/>
+<line class="s3" x1="150.0" y1="435.0" x2="650.0" y2="435.0"/>
+<rect class="boxb" x="118.0" y="415.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="150" y="440" text-anchor="middle">R1</text>
+<rect class="boxb" x="368.0" y="360.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="400" y="385" text-anchor="middle">R2</text>
+<rect class="boxb" x="618.0" y="415.0" width="64.0" height="40.0" rx="8"/>
+<text class="txt" x="650" y="440" text-anchor="middle">R3</text>
+<text class="monos" x="515" y="400" text-anchor="start">cost 10</text>
+<text class="monos" x="376" y="457" text-anchor="start">cost 100</text>
+<rect class="cell" x="742.0" y="352.0" width="300.0" height="84.0" rx="8"/>
+<text class="txt" x="756" y="378" text-anchor="start">R1 → R3 (ทางเดียวที่เหลือ)</text>
+<text class="monos" x="756" y="398" text-anchor="start">cost 110 · ttl 64</text>
+<text class="monos" x="756" y="417" text-anchor="start">next hop 10.18.13.2</text>
+<text class="small" x="40" y="268" text-anchor="start">cost ในตารางรวม cost ของ stub network 10.18.30.0/24 (10) ที่ R3 ประกาศไว้ด้วย</text>
+<text class="small" x="40" y="286" text-anchor="start">ttl คือค่าที่เห็นใน ping — ไม่ใช่ค่าที่อยู่ในตาราง · มันบอกว่า packet ผ่าน router กี่ตัว</text>
+<line class="rule" x1="40.0" y1="500.0" x2="1040.0" y2="500.0"/>
+<rect class="boxg" x="40.0" y="520.0" width="236.0" height="132.0" rx="8"/>
+<text class="ptitle" x="56" y="550" text-anchor="start">1. รู้ตัว</text>
+<text class="small" x="56" y="580" text-anchor="start">การ์ดแจ้ง link down</text>
+<text class="small" x="56" y="600" text-anchor="start">ไม่ต้องรอ dead timer</text>
+<line class="wire" x1="278.0" y1="586.0" x2="298.0" y2="586.0"/>
+<polygon class="head" points="298.0,586.0 290.6,589.1 290.6,582.9"/>
+<rect class="boxg" x="302.0" y="520.0" width="236.0" height="132.0" rx="8"/>
+<text class="ptitle" x="318" y="550" text-anchor="start">2. LSA ใหม่</text>
+<text class="small" x="318" y="580" text-anchor="start">router-LSA ไม่มี l12</text>
+<text class="small" x="318" y="600" text-anchor="start">sequence +1</text>
+<line class="wire" x1="540.0" y1="586.0" x2="560.0" y2="586.0"/>
+<polygon class="head" points="560.0,586.0 552.6,589.1 552.6,582.9"/>
+<rect class="boxg" x="564.0" y="520.0" width="236.0" height="132.0" rx="8"/>
+<text class="ptitle" x="580" y="550" text-anchor="start">3. flood</text>
+<text class="small" x="580" y="580" text-anchor="start">Link State Update</text>
+<text class="small" x="580" y="600" text-anchor="start">รอ ack จากทุกตัว</text>
+<line class="wire" x1="802.0" y1="586.0" x2="822.0" y2="586.0"/>
+<polygon class="head" points="822.0,586.0 814.6,589.1 814.6,582.9"/>
+<rect class="boxg" x="826.0" y="520.0" width="236.0" height="132.0" rx="8"/>
+<text class="ptitle" x="842" y="550" text-anchor="start">4. SPF</text>
+<text class="small" x="842" y="580" text-anchor="start">Dijkstra ใหม่</text>
+<text class="small" x="842" y="600" text-anchor="start">จาก LSDB ที่เพิ่งรับ</text>
+</svg>
