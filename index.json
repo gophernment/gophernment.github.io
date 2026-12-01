@@ -1,5 +1,20 @@
 [
   {
+    "slug": "2026-12-01-network-18-ospf-interior-routing",
+    "title": "OSPF: router คุยกันเองด้วยแผนที่เดียวกัน — link-state, Dijkstra และวันที่ลิงก์ขาด (ตอนที่ 18)",
+    "date": "2026-12-01",
+    "tags": [
+      "network",
+      "ospf",
+      "routing",
+      "dijkstra",
+      "link-state",
+      "golang",
+      "linux"
+    ],
+    "description": "ตอนที่แล้วเราเขียน static route ด้วยมือทีละเส้น และมันไม่รู้ตัวเลยตอนลิงก์ขาด — บทนี้คือคำตอบของปัญหานั้น: OSPF ที่ให้ router แลกเปลี่ยนแผนที่ของ network กันเอง หาเส้นทางสั้นสุดด้วย Dijkstra และแบ่ง network เป็น area เพื่อไม่ให้แผนที่โตเกินจำเป็น ลงมือจริงด้วย bird2 สามตัวใน network namespace, ตัดลิงก์แล้วดู route เปลี่ยนเองในหลักวินาที (TTL ใน ping เปลี่ยนจาก 63 เป็น 64 คือหลักฐานว่าเส้นทางสั้นลงจริง) พร้อมเขียน LSDB + Dijkstra ใน Go ที่ให้ตัวเลขตรงกับของจริงทีละตัว"
+  },
+  {
     "slug": "2026-11-28-pm-01-what-is-project-manager",
     "title": "Project Manager คืออะไร: บทบาทจริง และ 8 ตำแหน่งที่คนชอบสับสน (ตอนที่ 01)",
     "date": "2026-11-28",
