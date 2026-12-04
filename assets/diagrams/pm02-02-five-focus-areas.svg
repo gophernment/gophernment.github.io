@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" width="1160" height="800" role="img" aria-label="ห้าส่วนของงานบริหารโปรเจกต์ตาม PMBOK 8: initiating, planning, executing, monitoring and controlling, closing พร้อมความต่างระหว่าง phase ของผลส่งมอบกับ focus area ของงานบริหาร">
+<style>
+text { font-family: "Noto Sans Thai", "DejaVu Sans", sans-serif; font-size: 13px; fill: #1a1a1a; }
+.hdr { font-weight: 700; font-size: 20px; }
+.sub { fill: #57606a; font-size: 13.5px; }
+.ptitle { font-weight: 700; font-size: 15.5px; }
+.big { font-weight: 700; font-size: 22px; }
+.txt { font-size: 13px; }
+.lbl { fill: #57606a; font-size: 12px; }
+.small { fill: #57606a; font-size: 12px; }
+.tiny { fill: #6e7781; font-size: 11px; }
+.num { fill: #57606a; font-size: 12px; font-weight: 700; }
+.qlab { font-weight: 700; font-size: 13.5px; fill: #7a4d00; }
+.axlab { font-weight: 700; font-size: 12.5px; fill: #3d4450; }
+.boxg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.3; }
+.boxq { fill: #fff8e5; stroke: #bf8700; stroke-width: 1.4; }
+.boxb { fill: #eef4ff; stroke: #0969da; stroke-width: 1.7; }
+.boxi { fill: #eefaf1; stroke: #1a7f37; stroke-width: 1.3; }
+.boxv { fill: #f6f2ff; stroke: #8250df; stroke-width: 1.3; }
+.boxk { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.2; }
+.boxo { fill: #fff1e5; stroke: #bc4c00; stroke-width: 1.3; }
+.rule { stroke: #d0d7de; stroke-width: 1.2; }
+.dash { stroke: #b6bfc9; stroke-width: 1.4; stroke-dasharray: 7 6; }
+.dash2 { stroke: #0969da; stroke-width: 1.4; stroke-dasharray: 5 5; }
+.axis { stroke: #57606a; stroke-width: 1.8; }
+.note { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.2; }
+.mk { stroke: #1a7f37; stroke-width: 2.2; }
+.mk2 { stroke: #bc4c00; stroke-width: 2.2; }
+</style>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0969da"/></marker>
+</defs>
+<rect x="0" y="0" width="1160" height="800" fill="#ffffff"/>
+<text class="hdr" x="580" y="42" text-anchor="middle">5 ส่วนของงานบริหาร — ไม่ใช่ 5 ขั้นที่ต้องเดินตามลำดับ</text>
+<text class="sub" x="580" y="68" text-anchor="middle">PMBOK 8 เรียกทั้งห้านี้ว่า focus areas (เดิมชื่อ process groups) — ใช้ได้ทั้ง predictive, agile และ hybrid</text>
+<rect class="boxi" x="36" y="100" width="200" height="248" rx="8"/>
+<text class="ptitle" x="50" y="126" text-anchor="start">Initiating</text>
+<text class="lbl" x="50" y="150" text-anchor="start">เริ่มและอนุมัติ</text>
+<text class="small" x="50" y="178" text-anchor="start">ทำไมต้องทำ</text>
+<text class="small" x="50" y="200" text-anchor="start">ใครอนุมัติ ใครได้ผล</text>
+<text class="small" x="50" y="222" text-anchor="start">ได้: project charter</text>
+<text class="small" x="50" y="244" text-anchor="start">และ stakeholder register</text>
+<text class="tiny" x="50" y="334" text-anchor="start">2 processes</text>
+<rect class="boxb" x="258" y="100" width="200" height="248" rx="8"/>
+<text class="ptitle" x="272" y="126" text-anchor="start">Planning</text>
+<text class="lbl" x="272" y="150" text-anchor="start">วางแผน</text>
+<text class="small" x="272" y="178" text-anchor="start">จะไปถึงยังไง</text>
+<text class="small" x="272" y="200" text-anchor="start">ขอบเขต เวลา เงิน คน</text>
+<text class="small" x="272" y="222" text-anchor="start">ได้: baseline ของ scope,</text>
+<text class="small" x="272" y="244" text-anchor="start">schedule, budget + risk</text>
+<text class="tiny" x="272" y="334" text-anchor="start">19 processes</text>
+<rect class="boxv" x="480" y="100" width="200" height="248" rx="8"/>
+<text class="ptitle" x="494" y="126" text-anchor="start">Executing</text>
+<text class="lbl" x="494" y="150" text-anchor="start">ลงมือทำ</text>
+<text class="small" x="494" y="178" text-anchor="start">งานจริงเกิดขึ้นที่นี่</text>
+<text class="small" x="494" y="200" text-anchor="start">สร้างผลส่งมอบ</text>
+<text class="small" x="494" y="222" text-anchor="start">แก้ปัญหารายวัน</text>
+<text class="small" x="494" y="244" text-anchor="start">ได้: deliverables จริง</text>
+<text class="tiny" x="494" y="334" text-anchor="start">8 processes</text>
+<rect class="boxo" x="702" y="100" width="200" height="248" rx="8"/>
+<text class="ptitle" x="716" y="126" text-anchor="start">M&amp;C</text>
+<text class="lbl" x="716" y="150" text-anchor="start">เฝ้าและปรับ</text>
+<text class="small" x="716" y="178" text-anchor="start">Monitoring &amp; Controlling</text>
+<text class="small" x="716" y="200" text-anchor="start">ยังอยู่บนเส้นไหม</text>
+<text class="small" x="716" y="222" text-anchor="start">เทียบจริงกับแผน</text>
+<text class="small" x="716" y="244" text-anchor="start">ได้: status report</text>
+<text class="small" x="716" y="266" text-anchor="start">และ change request</text>
+<text class="tiny" x="716" y="334" text-anchor="start">10 processes</text>
+<rect class="boxg" x="924" y="100" width="200" height="248" rx="8"/>
+<text class="ptitle" x="938" y="126" text-anchor="start">Closing</text>
+<text class="lbl" x="938" y="150" text-anchor="start">ปิดให้เรียบร้อย</text>
+<text class="small" x="938" y="178" text-anchor="start">รับงานอย่างเป็นทางการ</text>
+<text class="small" x="938" y="200" text-anchor="start">ปิดสัญญา คืนทีม</text>
+<text class="small" x="938" y="222" text-anchor="start">เก็บ lessons learned</text>
+<text class="small" x="938" y="244" text-anchor="start">ได้: acceptance</text>
+<text class="tiny" x="938" y="334" text-anchor="start">1 process</text>
+<rect class="boxo" x="258" y="382" width="866" height="66" rx="6"/>
+<text class="ptitle" x="274" y="408" text-anchor="start">Monitoring &amp; Controlling ไม่ใช่ด่านสุดท้าย</text>
+<text class="lbl" x="274" y="430" text-anchor="start">วิ่งขนานกับ planning และ executing ตั้งแต่ชิ้นงานแรกถึงชิ้นสุดท้าย — เจอเบี่ยงก็ย้อนกลับไปแก้แผน</text>
+<line class="dash2" x1="358.0" y1="354" x2="358.0" y2="378" marker-end="url(#arb)" marker-start="url(#arb)"/>
+<line class="dash2" x1="580.0" y1="354" x2="580.0" y2="378" marker-end="url(#arb)" marker-start="url(#arb)"/>
+<text class="axlab" x="36" y="508" text-anchor="start">แกน A — phase ของผลส่งมอบ (ตัวอย่าง: โปรเจกต์ย้ายสำนักงาน)</text>
+<rect class="boxk" x="36" y="520" width="200" height="44" rx="6"/>
+<text class="txt" x="136.0" y="547" text-anchor="middle">หาที่ใหม่</text>
+<line class="rule" x1="238" y1="542" x2="254" y2="542" marker-end="url(#ar)"/>
+<rect class="boxk" x="258" y="520" width="200" height="44" rx="6"/>
+<text class="txt" x="358.0" y="547" text-anchor="middle">ออกแบบผัง</text>
+<line class="rule" x1="460" y1="542" x2="476" y2="542" marker-end="url(#ar)"/>
+<rect class="boxk" x="480" y="520" width="200" height="44" rx="6"/>
+<text class="txt" x="580.0" y="547" text-anchor="middle">ปรับปรุงสถานที่</text>
+<line class="rule" x1="682" y1="542" x2="698" y2="542" marker-end="url(#ar)"/>
+<rect class="boxk" x="702" y="520" width="200" height="44" rx="6"/>
+<text class="txt" x="802.0" y="547" text-anchor="middle">เคลื่อนย้าย</text>
+<line class="rule" x1="904" y1="542" x2="920" y2="542" marker-end="url(#ar)"/>
+<rect class="boxk" x="924" y="520" width="200" height="44" rx="6"/>
+<text class="txt" x="1024.0" y="547" text-anchor="middle">ตรวจรับ &amp; ปิด</text>
+<text class="tiny" x="36" y="586" text-anchor="start">phase ตอบคำถาม “งานอะไรเสร็จเมื่อไหร่” — และเป็นตัวกำหนดว่าอะไรคือผลส่งมอบของรอบนั้น</text>
+<text class="axlab" x="36" y="626" text-anchor="start">แกน B — focus area ของงานบริหาร (วนซ้ำในทุก phase และทุก sprint)</text>
+<rect class="boxb" x="36" y="638" width="200" height="44" rx="6"/>
+<text class="txt" x="136.0" y="665" text-anchor="middle">Initiating</text>
+<line class="rule" x1="238" y1="660" x2="254" y2="660" marker-end="url(#ar)"/>
+<rect class="boxb" x="258" y="638" width="200" height="44" rx="6"/>
+<text class="txt" x="358.0" y="665" text-anchor="middle">Planning</text>
+<line class="rule" x1="460" y1="660" x2="476" y2="660" marker-end="url(#ar)"/>
+<rect class="boxb" x="480" y="638" width="200" height="44" rx="6"/>
+<text class="txt" x="580.0" y="665" text-anchor="middle">Executing</text>
+<line class="rule" x1="682" y1="660" x2="698" y2="660" marker-end="url(#ar)"/>
+<rect class="boxb" x="702" y="638" width="200" height="44" rx="6"/>
+<text class="txt" x="802.0" y="665" text-anchor="middle">M&amp;C</text>
+<line class="rule" x1="904" y1="660" x2="920" y2="660" marker-end="url(#ar)"/>
+<rect class="boxb" x="924" y="638" width="200" height="44" rx="6"/>
+<text class="txt" x="1024.0" y="665" text-anchor="middle">Closing</text>
+<path d="M 1024.0 690 C 1024.0 720, 136.0 720, 136.0 690" fill="none" class="dash2" marker-end="url(#arb)"/>
+<text class="tiny" x="580" y="736" text-anchor="middle">วงเดียวกันนี้เกิดขึ้นซ้ำในทุก sprint — sprint ละ 2 สัปดาห์ก็มี initiating ย่อ ๆ ของตัวเอง</text>
+<rect class="note" x="36" y="754" width="1088" height="40" rx="6"/>
+<text class="small" x="52" y="779" text-anchor="start">สองแกนนี้เกิดพร้อมกันบนงานชิ้นเดียว: ตอน “เคลื่อนย้าย” (phase A) ทีมยังต้อง planning, executing และเฝ้า M&amp;C อยู่ตลอด</text>
+</svg>
