@@ -1,5 +1,19 @@
 [
   {
+    "slug": "2026-12-04-pm-02-what-is-project-lifecycle",
+    "title": "\"โปรเจกต์\" คืออะไร: งานแบบไหนถึงนับ และ 5 เฟสที่ PM ต้องเดินผ่าน (ตอนที่ 02)",
+    "date": "2026-12-04",
+    "tags": [
+      "pm",
+      "projectmanagement",
+      "career",
+      "projectlifecycle",
+      "agile",
+      "pmp"
+    ],
+    "description": "ตอนที่ 02 ของซีรีส์ Path to PM — นิยามคำว่า project ตาม PMI (temporary, unique, มีเป้าหมาย) ต่างจากงานประจำ (operations) อย่างไร, project life cycle คืออะไร, ห้า focus areas (initiating / planning / executing / monitoring & controlling / closing) ที่เคยเรียกกันว่า process groups, ทำไม phase กับ focus area ไม่ใช่เรื่องเดียวกัน และตัวอย่างจริงสองชิ้น — โปรเจกต์ย้ายสำนักงาน 6 เดือน กับแอปใหม่ 4 sprint ที่ทำให้เห็นว่าห้าเฟสวนซ้ำได้"
+  },
+  {
     "slug": "2026-12-01-network-18-ospf-interior-routing",
     "title": "OSPF: router คุยกันเองด้วยแผนที่เดียวกัน — link-state, Dijkstra และวันที่ลิงก์ขาด (ตอนที่ 18)",
     "date": "2026-12-01",
