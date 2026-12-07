@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 700" width="1080" height="700" role="img" aria-label="ลำดับการตัดสินของ BGP (Cisco) ตั้งแต่ LOCAL_PREF สูงสุด ไปจนถึง neighbor address ต่ำสุด">
+<style>
+text { font-family: "Noto Sans Thai", "DejaVu Sans", sans-serif; font-size: 12px; fill: #1a1a1a; }
+.hdr { font-weight: 700; font-size: 17.5px; }
+.sub { fill: #57606a; font-size: 12.5px; }
+.ptitle { font-weight: 700; font-size: 14px; }
+.txt { font-size: 12px; }
+.lbl { fill: #57606a; font-size: 11px; }
+.small { fill: #57606a; font-size: 10.5px; }
+.mono { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 11px; fill: #0a3069; }
+.monos { font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-size: 10px; fill: #57606a; }
+.bad { fill: #b62324; font-size: 10.5px; font-weight: 700; }
+.boxg { fill: #ffffff; stroke: #d0d7de; stroke-width: 1.3; }
+.boxb { fill: #eef4ff; stroke: #0969da; stroke-width: 1.5; }
+.boxy { fill: #fff8e5; stroke: #bf8700; stroke-width: 1.4; }
+.boxi { fill: #eefaf1; stroke: #1a7f37; stroke-width: 1.4; }
+.boxr { fill: #fdeff0; stroke: #b62324; stroke-width: 1.4; }
+.cell { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.1; }
+.wire { stroke: #8c959f; stroke-width: 1.8; fill: none; }
+.wire2 { stroke: #b6bfc8; stroke-width: 1.2; fill: none; stroke-dasharray: 5 5; }
+.s1 { stroke: #0969da; stroke-width: 2.2; fill: none; }
+.s2 { stroke: #1a7f37; stroke-width: 2.2; fill: none; }
+.s3 { stroke: #bf8700; stroke-width: 2.2; fill: none; }
+.s4 { stroke: #8250df; stroke-width: 2.2; fill: none; }
+.head { fill: #8c959f; }
+.head1 { fill: #0969da; }
+.head2 { fill: #1a7f37; }
+.head3 { fill: #bf8700; }
+.head4 { fill: #8250df; }
+.rule { stroke: #d0d7de; stroke-width: 1.2; }
+</style>
+<rect x="0" y="0" width="1080" height="700" fill="#ffffff"/>
+<text class="hdr" x="40" y="40" text-anchor="start">BGP เลือกเส้นทางยังไง — เรียงตามลำดับ</text>
+<text class="sub" x="40" y="64" text-anchor="start">ลำดับนี้เป็นของ Cisco/vendor ส่วนใหญ่ RFC 4271 ไม่ได้บังคับลำดับ เปิดให้ implement เองได้</text>
+<rect class="boxi" x="40.0" y="108.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="56" y="138" text-anchor="start">1. LOCAL_PREF สูงสุด</text>
+<text class="small" x="56" y="162" text-anchor="start">เลือกทางที่ชอบก่อน (local preference)</text>
+<text class="monos" x="56" y="184" text-anchor="start">บทนี้ตั้ง 200 → ชนะทางอื่น</text>
+<rect class="boxg" x="40.0" y="220.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="56" y="250" text-anchor="start">2. locally originated</text>
+<text class="small" x="56" y="274" text-anchor="start">เส้นทางที่ตัวเองเป็นเจ้าของ</text>
+<text class="monos" x="56" y="296" text-anchor="start">next hop 0.0.0.0</text>
+<rect class="boxi" x="40.0" y="332.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="56" y="362" text-anchor="start">3. AS_PATH สั้นสุด</text>
+<text class="small" x="56" y="386" text-anchor="start">นับจำนวน AS ในเส้นทาง (path vector)</text>
+<text class="monos" x="56" y="408" text-anchor="start">บทนี้: 1 &lt; 2 จึงเลือก direct</text>
+<rect class="boxg" x="40.0" y="444.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="56" y="474" text-anchor="start">4. ORIGIN ต่ำสุด</text>
+<text class="small" x="56" y="498" text-anchor="start">IGP (0) &lt; EGP (1) &lt; INCOMPLETE (2)</text>
+<text class="monos" x="56" y="520" text-anchor="start">มาจากโปรโตคอลที่เติม route นี้</text>
+<rect class="boxi" x="40.0" y="556.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="56" y="586" text-anchor="start">5. MED ต่ำสุด</text>
+<text class="small" x="56" y="610" text-anchor="start">เพื่อนบอก "ชอบทางนี้มากกว่า"</text>
+<text class="monos" x="56" y="632" text-anchor="start">บทนี้: MED 50 ชนะ 200</text>
+<rect class="boxg" x="560.0" y="108.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="576" y="138" text-anchor="start">6. eBGP ก่อน iBGP</text>
+<text class="small" x="576" y="162" text-anchor="start">เส้นทางจากภายนอกดีกว่าจากในบ้าน</text>
+<text class="monos" x="576" y="184" text-anchor="start">eBGP ต้องมี policy ข้ามองค์กร</text>
+<rect class="boxg" x="560.0" y="220.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="576" y="250" text-anchor="start">7. IGP metric ต่ำสุด</text>
+<text class="small" x="576" y="274" text-anchor="start">ไปหา NEXT_HOP ใกล้แค่ไหน (ใช้ IGP)</text>
+<text class="monos" x="576" y="296" text-anchor="start">BGP ไม่รู้ cost ภายใน</text>
+<rect class="boxg" x="560.0" y="332.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="576" y="362" text-anchor="start">8. route เก่าสุด (eBGP)</text>
+<text class="small" x="576" y="386" text-anchor="start">เสถียรกว่า — ไม่เด้งตาม route ใหม่</text>
+<text class="monos" x="576" y="408" text-anchor="start">เฉพาะเส้นทาง eBGP</text>
+<rect class="boxg" x="560.0" y="444.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="576" y="474" text-anchor="start">9. router ID ต่ำสุด</text>
+<text class="small" x="576" y="498" text-anchor="start">tie-break สุดท้ายก่อน neighbor</text>
+<text class="monos" x="576" y="520" text-anchor="start">ค่า identity ของ router</text>
+<rect class="boxg" x="560.0" y="556.0" width="480.0" height="92.0" rx="8"/>
+<text class="ptitle" x="576" y="586" text-anchor="start">10. neighbor address ต่ำสุด</text>
+<text class="small" x="576" y="610" text-anchor="start">ตัดสินขั้นสุดท้าย</text>
+<text class="monos" x="576" y="632" text-anchor="start">ถ้ายังเท่ากันอีก</text>
+<text class="small" x="40" y="678" text-anchor="start">สามข้อที่แล็บนี้ทดลองจริง: LOCAL_PREF (ข้อ 1), AS_PATH (ข้อ 3), MED (ข้อ 5)</text>
+</svg>
