@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-07-network-19-bgp-internet-routing",
+    "title": "BGP: ทำไม internet ถึง 'เลือกทาง' — autonomous system, path vector และวันที่ router ทั่วโลกเชื่อเส้นทางปลอม (ตอนที่ 19)",
+    "date": "2026-12-07",
+    "tags": [
+      "network",
+      "bgp",
+      "routing",
+      "autonomous-system",
+      "path-vector",
+      "rpki",
+      "golang",
+      "linux"
+    ],
+    "description": "ตอนที่แล้ว OSPF ทำให้ router ในองค์กรเดียวเห็นแผนที่เดียวกันได้ — แต่ internet ไม่ได้มีเจ้าของคนเดียว มันคือ ~80,000 AS ที่ต่างฝ่ายต่างบริหารเส้นทางของตัวเองและไม่ไว้ใจกัน บทนี้คือ BGP: path vector ที่ประกาศเส้นทางทั้งเส้น (AS_PATH) แทนที่จะถือแผนที่ทั้งโลก, ทำไม internet 'เลือกทาง' ด้วย policy ไม่ใช่ shortest path, วิธีที่เส้นทางปลอม (hijack) หลอก router ทั่วโลกได้จริง แล้ว RPKI ปิดช่องนั้นยังไง ลงมือจริงด้วย bird2 ห้า namespace หลาย AS — prepend, LOCAL_PREF, MED, hijack แล้วเปิด ROA ให้ router drop เส้นทางปลอม — และเขียน BGP message codec ใน Go ที่ต่อ TCP 179 ไปหา bird จริง ๆ แล้วถอด UPDATE กลับมาทีละ attribute"
+  },
+  {
     "slug": "2026-12-04-pm-02-what-is-project-lifecycle",
     "title": "\"โปรเจกต์\" คืออะไร: งานแบบไหนถึงนับ และ 5 เฟสที่ PM ต้องเดินผ่าน (ตอนที่ 02)",
     "date": "2026-12-04",
